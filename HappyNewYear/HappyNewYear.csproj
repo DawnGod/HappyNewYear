@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <Version>0.1.0</Version>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <AssemblyName>HappyNewYear</AssemblyName>
+        <RootNamespace>HappyNewYear</RootNamespace>
+        <SurvivalcraftModId>dawngod.happynewyear</SurvivalcraftModId>
+        <SurvivalcraftModManifest>$(MSBuildProjectDirectory)/../manifest.json</SurvivalcraftModManifest>
+    </PropertyGroup>
+
+    <!--
+      Add the SDK references here:
+        SCNET.Survivalcraft.Core     (ExcludeAssets="runtime")
+        SCNET.Survivalcraft.Hosting  (ExcludeAssets="runtime")
+        SCNET.ContentTool            (PrivateAssets="all", builds the .scpkg)
+    -->
+    <ItemGroup>
+    </ItemGroup>
+</Project>

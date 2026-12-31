@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "type": "mod",
+  "identifier": "dawngod.happynewyear",
+  "name": "Happy New Year",
+  "summary": "跨年倒计时、烟花秀与新年礼物。New Year countdown, fireworks show and gifts.",
+  "description": "仅服务端模组：跨年前公告与倒计时，零点为所有在线玩家燃放烟花并显示祝福，1 月 1–3 日每日赠送烟花。Server-only New Year event.",
+  "version": "0.1.0",
+  "payload": {
+    "format": "scnet.mod-v1",
+    "entry": "payload/mod.json",
+    "mediaType": "application/json"
+  },
+  "metadata": {
+    "scope": "server",
+    "entrypoint": "HappyNewYear.ModEntry, HappyNewYear",
+    "canRemoveFromWorld": true,
+    "dependencies": []
+  }
+}
